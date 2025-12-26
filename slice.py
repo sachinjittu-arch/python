@@ -1,0 +1,10 @@
+a="sachin is the best"
+print(a[0])
+print(a[-1])
+print(a[0:8])
+print(a[0:])
+print(a[:9])
+print(a[3:10])
+print(a[3:111:2])
+print(a[:])   
+print(len(a))

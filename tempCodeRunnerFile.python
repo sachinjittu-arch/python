@@ -1,0 +1,6 @@
+def create_stack():
+    stack=list()
+    return stack
+
+def isempty(stack):
+    return len(stack)==0

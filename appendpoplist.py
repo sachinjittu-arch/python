@@ -1,0 +1,13 @@
+l1=[]
+l1.append(10)
+l1.append(20)
+l1.append(30)
+l1.append(40)
+l1.append(50)
+l1.append(60)
+l1.append(70)
+print(l1)
+l1.pop()
+print(l1.pop())
+print(l1.pop())
+print(l1.pop())
